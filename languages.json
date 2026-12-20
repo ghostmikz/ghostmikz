@@ -2,22 +2,22 @@
   "languages": [
     {
       "name": "Kotlin",
-      "pct": 37.2,
+      "pct": 38.6,
       "color": "#A97BFF"
     },
     {
       "name": "Java",
-      "pct": 23.0,
+      "pct": 22.3,
       "color": "#b07219"
     },
     {
       "name": "TypeScript",
-      "pct": 11.7,
+      "pct": 11.3,
       "color": "#3178c6"
     },
     {
       "name": "PHP",
-      "pct": 5.4,
+      "pct": 5.2,
       "color": "#4F5D95"
     },
     {
@@ -26,5 +26,5 @@
       "color": "#563d7c"
     }
   ],
-  "other_pct": 17.9
+  "other_pct": 17.8
 }
