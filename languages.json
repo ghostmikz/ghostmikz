@@ -2,29 +2,29 @@
   "languages": [
     {
       "name": "Kotlin",
-      "pct": 38.6,
+      "pct": 30.8,
       "color": "#A97BFF"
     },
     {
       "name": "Java",
-      "pct": 22.3,
+      "pct": 18.9,
       "color": "#b07219"
     },
     {
+      "name": "Rust",
+      "pct": 17.8,
+      "color": "#dea584"
+    },
+    {
       "name": "TypeScript",
-      "pct": 11.3,
+      "pct": 9.6,
       "color": "#3178c6"
     },
     {
       "name": "PHP",
-      "pct": 5.2,
+      "pct": 4.4,
       "color": "#4F5D95"
-    },
-    {
-      "name": "CSS",
-      "pct": 4.8,
-      "color": "#563d7c"
     }
   ],
-  "other_pct": 17.8
+  "other_pct": 18.6
 }
