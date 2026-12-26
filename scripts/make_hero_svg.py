@@ -117,7 +117,7 @@ ROWS_INFO = [
     ("host",),
     ("kv", "Now", "Software Engineer @ Smart Retail Systems"),
     ("kv", "Location", "Ulaanbaatar, Mongolia"),
-    ("kv", "Focus", "AI & Machine Learning, Backend"),
+    ("kv", "Focus", "Apps, Backend, AI"),
     ("kv", "Edu", "B.Eng Software Engineering, NMIT '28"),
     ("kv", "Systems", "Debian (GNOME), Fedora (Sway)"),
     *ACTIVITY_ROWS,
