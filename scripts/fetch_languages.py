@@ -4,7 +4,6 @@ GitHub API and write languages.json (top 5 + "Other"), consumed by
 make_hero_svg.py. Run manually, or automatically by
 .github/workflows/update-languages.yml on a schedule.
 """
-import datetime
 import json
 import os
 import urllib.request
@@ -75,11 +74,11 @@ with open(OUT, "w") as f:
 print("wrote", OUT, data)
 
 
-# ---- activity: contributions this calendar year (GraphQL) -------------
+# ---- activity: contributions in the last year (GraphQL) ---------------
+# the last 12 months, like the GitHub profile page, so January does not start at 0
 # kept separate and non-fatal: if this query fails, the old stats.json stays
 # and the language update above still goes through.
-year = datetime.datetime.now(datetime.timezone.utc).year
-query = (f'{{ user(login: "{USER}") {{ contributionsCollection(from: "{year}-01-01T00:00:00Z") '
+query = (f'{{ user(login: "{USER}") {{ contributionsCollection '
          f'{{ contributionCalendar {{ totalContributions }} }} }} }}')
 try:
     req = urllib.request.Request(
@@ -91,7 +90,7 @@ try:
         res = json.load(resp)
     total = res["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
     with open(STATS_OUT, "w") as f:
-        json.dump({"year": year, "contributions": total}, f, indent=2)
-    print("wrote", STATS_OUT, total, "contributions in", year)
+        json.dump({"contributions": total}, f, indent=2)
+    print("wrote", STATS_OUT, total, "contributions in the last year")
 except Exception as e:  # noqa: BLE001 -- any failure just keeps the old file
     print("activity fetch failed, keeping old stats.json:", e)

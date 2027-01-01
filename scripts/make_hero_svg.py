@@ -100,7 +100,7 @@ ACTIVITY_ROWS = []
 try:
     with open(STATS_DATA) as f:
         _stats = json.load(f)
-    ACTIVITY_ROWS = [("kv", "Activity", f"{_stats['contributions']} contributions in {_stats['year']}")]
+    ACTIVITY_ROWS = [("kv", "Activity", f"{_stats['contributions']} contributions in the last year")]
 except (OSError, ValueError, KeyError):
     pass
 
